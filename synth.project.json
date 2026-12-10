@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "eupoecila-australasiae",
+  "domain": "biosphere",
+  "asset_kind": "fauna",
+  "work_packet": "TW-17",
+  "entity_iri": "https://ecopunk.org/entity/taxa/eupoecila-australasiae",
+  "entry_source": "source/eupoecila-australasiae.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0",
+  "fiction": false
+}

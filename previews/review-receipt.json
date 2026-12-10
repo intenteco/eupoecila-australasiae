@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.005950000137090683,
+      0.012070000171661377,
+      0.006750000175088644
+    ],
+    "bounds_min": [
+      -0.005950000137090683,
+      0.0,
+      -0.009789999574422836
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.05000000074505806,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.0060350000858306885,
+      -0.0015199996996670961
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 1,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.033418264240026474,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 8192,
+    "vertex_count": 4188,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 138048,
+    "path": "\\\\?\\C:\\github\\eco-intent\\eupoecila-australasiae\\dist\\eupoecila-australasiae.10d",
+    "sha256": "4570d68911a0bb310bdb7641653e621eb6f8413a8e3975fce7c13fb1752a7368"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 123557,
+      "camera_distance_applied": 0.05000000074505806,
+      "camera_distance_requested": 0.033418264240026474,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.0060350000858306885,
+        -0.0015199996996670961
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "b3eedb60b5ced2b92771b08a113623e62450cafba750411bb0a4de3ee97454fd",
+      "width": 2048
+    },
+    {
+      "bytes": 114617,
+      "camera_distance_applied": 0.05000000074505806,
+      "camera_distance_requested": 0.033418264240026474,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.0060350000858306885,
+        -0.0015199996996670961
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "7fb33f46c2969f31d4c3806021d28a1f252b3182681f7171fb1b8a56e5b4fa4d",
+      "width": 2048
+    },
+    {
+      "bytes": 109857,
+      "camera_distance_applied": 0.05000000074505806,
+      "camera_distance_requested": 0.033418264240026474,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.0060350000858306885,
+        -0.0015199996996670961
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "cc444bc8ef9599665cc8bd6a7a52603f9aa92b868f81c7286039d0d9684e0516",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-17",
+  "slug": "eupoecila-australasiae",
+  "inspected_by_generator": false
+}
