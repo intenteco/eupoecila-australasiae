@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 138048,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eupoecila-australasiae\\dist\\eupoecila-australasiae.10d",
+    "path": "\\/?/<workspace>/eco-intent/eupoecila-australasiae/dist/eupoecila-australasiae.10d",
     "sha256": "4570d68911a0bb310bdb7641653e621eb6f8413a8e3975fce7c13fb1752a7368"
   },
   "textures": {
