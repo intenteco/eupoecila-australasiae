@@ -19,7 +19,7 @@
       0.0060350000858306885,
       -0.0015199996996670961
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 8192,
     "vertex_count": 4188,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 138048,
-    "path": "\\/?/<workspace>/eco-intent/eupoecila-australasiae/dist/eupoecila-australasiae.10d",
-    "sha256": "4570d68911a0bb310bdb7641653e621eb6f8413a8e3975fce7c13fb1752a7368"
+    "bytes": 1194624,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\eupoecila-australasiae\\subd\\export\\eupoecila-australasiae-pbr.10d",
+    "sha256": "ee613b8a3016228f6699350b97550c7a941ddb3a041cc7ab181078079a2b55f9"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 123557,
+      "bytes": 4722739,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.033418264240026474,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "b3eedb60b5ced2b92771b08a113623e62450cafba750411bb0a4de3ee97454fd",
+      "sha256": "19fd1efb868309e60ede35f7ae8a916f1a54d95621e811fb29bea415ee4e6867",
       "width": 2048
     },
     {
-      "bytes": 114617,
+      "bytes": 4728048,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.033418264240026474,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "7fb33f46c2969f31d4c3806021d28a1f252b3182681f7171fb1b8a56e5b4fa4d",
+      "sha256": "86f6bfb6d0a7100774ef9073985513ae71f66c6d40bcb966170f0a0fd8bfe747",
       "width": 2048
     },
     {
-      "bytes": 109857,
+      "bytes": 4710073,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.033418264240026474,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "cc444bc8ef9599665cc8bd6a7a52603f9aa92b868f81c7286039d0d9684e0516",
+      "sha256": "2f4d05fbe84d811546b30f2d64bedd9f2721d03cb690f6979de57c1b910ce4e8",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-17",
-  "slug": "eupoecila-australasiae",
-  "inspected_by_generator": false
+  ]
 }
