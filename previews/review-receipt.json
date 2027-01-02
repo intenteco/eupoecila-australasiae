@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1389120,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eupoecila-australasiae\\dist\\eupoecila-australasiae-pbr.10d",
+    "path": "eupoecila-australasiae/dist/eupoecila-australasiae-pbr.10d",
     "sha256": "4cf5877959c78d09257f0918566e3fd0d77871355b7f96cf16bfe8128be46ab2"
   },
   "textures": {
     "asset_key": "outputs/eupoecila-australasiae-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\eupoecila-australasiae\\dist\\eupoecila-australasiae.hmc",
+    "hmc_path": "eupoecila-australasiae/dist/eupoecila-australasiae.hmc",
     "hmc_sha256": "3346a99b8b8e53d58db672fee03d1ab532fd847211f26c35159b825c68d18ccc",
     "requested": 2,
     "resident": 2
